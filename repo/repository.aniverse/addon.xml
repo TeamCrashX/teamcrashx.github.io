@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Points Kodi at the AniVerse update feed (DEC-038/039). REPO_URL in tools/build.py must match. -->
+<addon id="repository.aniverse" name="AniVerse Repository" version="1.0.2" provider-name="AniVerse">
+  <extension point="xbmc.addon.repository" name="AniVerse Repository">
+    <dir minversion="19.0.0">
+      <info compressed="false">https://chiefabs6-ops.github.io/aniverse-repo/addons.xml</info>
+      <checksum verify="sha256">https://chiefabs6-ops.github.io/aniverse-repo/addons.xml.sha256</checksum>
+      <datadir zip="true">https://chiefabs6-ops.github.io/aniverse-repo/</datadir>
+      <hashes>sha256</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Updates for AniVerse</summary>
+    <description lang="en_GB">Install this once; Kodi then offers AniVerse updates from it.</description>
+    <platform>all</platform>
+    <license>Personal use</license>
+    <assets>
+      <icon>aniverse-icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>

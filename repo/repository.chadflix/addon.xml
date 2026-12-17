@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.chadflix" name="ChadFlix Repository" version="1.0.1" provider-name="ChadFlix">
+    <extension point="xbmc.addon.repository" name="ChadFlix Repository">
+        <dir>
+            <info compressed="false">https://paulgithitgub.github.io/ChadFlix-Kodi-Skin/zips/addons.xml</info>
+            <checksum verify="sha256">https://paulgithitgub.github.io/ChadFlix-Kodi-Skin/zips/addons.xml.sha256</checksum>
+            <datadir zip="true">https://paulgithitgub.github.io/ChadFlix-Kodi-Skin/zips/</datadir>
+            <hashes>sha256</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">ChadFlix: unofficial modified Arctic Fuse 3 and POV for Kodi 21</summary>
+        <description lang="en_GB">Holds ChadFlix Setup and the add-ons it needs: a modified Arctic Fuse 3 skin, a modified POV, and the jurialmunkey add-ons the skin depends on. Unofficial: not made or supported by the original authors. See NOTICE.md at https://github.com/PaulGitHitGub/ChadFlix-Kodi-Skin</description>
+        <disclaimer lang="en_GB">Unofficial modified builds. Report problems to this repository, not to the original authors.</disclaimer>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later (repository add-on); see NOTICE.md for each add-on</license>
+        <source>https://github.com/PaulGitHitGub/ChadFlix-Kodi-Skin</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
