@@ -12,8 +12,8 @@
     <extension point="xbmc.addon.metadata">
 		<summary lang="en_GB">2026 FIFA World Cup Livestreams + Schedule</summary>
         <summary lang="de_DE">FIFA WM 2026 Livestreams + Spielplan</summary>
-        <description lang="en_GB">Small Kodi Add-on for the 2026 FIFA World Cup.[CR]Features:[CR]- 2026 World Cup Schedule[CR]- ARD + ZDF Livestreams[CR]- Direct Match Launch[CR]- Live Indicators[CR]- Filter by Matchday & Knockout Stage[CR]Uses publicly available streams from ARD and ZDF.</description>
-        <description lang="de_DE">Kleines Kodi-Addon für die FIFA Fußball-Weltmeisterschaft 2026.[CR]Funktionen:[CR]- Spielplan der WM 2026[CR]- ARD + ZDF Livestreams[CR]- Direkter Spielstart[CR]- Live-Markierungen[CR]- Filter nach Spieltagen & KO-Phase[CR]Verwendet öffentlich verfügbare Streams von ARD und ZDF.</description>
+        <description lang="en_GB">Small Kodi Add-on for the 2026 FIFA World Cup.[CR]Features:[CR]- 2026 World Cup Schedule[CR]- ARD + ZDF Livestreams[CR]- Direct Match Launch[CR]- Live Indicators[CR]- Filter by Matchday  Knockout Stage[CR]Uses publicly available streams from ARD and ZDF.</description>
+        <description lang="de_DE">Kleines Kodi-Addon für die FIFA Fußball-Weltmeisterschaft 2026.[CR]Funktionen:[CR]- Spielplan der WM 2026[CR]- ARD + ZDF Livestreams[CR]- Direkter Spielstart[CR]- Live-Markierungen[CR]- Filter nach Spieltagen KO-Phase[CR]Verwendet öffentlich verfügbare Streams von ARD und ZDF.</description>
         <platform>all</platform>
         <license>CC BY-NC-SA 4.0</license>
         <forum></forum>
