@@ -1,0 +1,46 @@
+v 2.2.3
+    - Fix: errors on some systems where the timezone was not set, or not set correctly.
+
+v 2.2.2
+    - Fix: on a fresh install, the addon failed to open with error: 'no such file or directory'.
+
+v 2.2.1
+    - In the channel descriptions the start time and programme name are now coloured to improve readability.
+    - Fix: On some systems the addon failed with 'No module named 'tzlocal' (regression from 2.2.0).
+
+v 2.2.0
+    - Display current and future programmes in the description with the stream start time in the user's timezone.
+    - Improved error handling and notifications.
+    - Fix: UHD streams were played in HD when the stream was available in both resolutions.
+v 2.1.1
+    - Fixed: add-on failed to open on Matrix.
+    - Allow sorting on title.
+
+v2.1.0
+    - Improve item titles and add info.
+    - Use Displaytype 'wide list' by default (on Kodi's default skin at least).
+
+v2.0.0
+    - Only display active streams and optionally enable 1080p and 4k (thanks @caspermcfadden95)
+    - Fix dash streams on Kodi 19 - 21 (Matrix, Nexus, Omega)
+    - Some other improvements and fixes.
+v1.0.1
+	- Updated sport stream urls.
+	- Increased the number of sport streams to 100.
+    - Reduced the number of red button streams, since only one seems to be available at all times.
+v0.7.0
+	- 24 sport streams.
+	- no longer depends on codequick.
+v0.6.0
+	- Better support for Kodi 21
+	- Use dash sport streams on Kodi 21, allowing 720p resolutions.
+	- All streams are on sub domains of bbci.co.uk.
+
+v0.5.0
+	- added some red button streams
+
+v0.4.0
+	- added more streams.
+
+v.0.0.1
+initial version
