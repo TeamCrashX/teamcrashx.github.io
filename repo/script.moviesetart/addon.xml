@@ -12,6 +12,6 @@
     <summary>Movie Set Artwork Automator 2</summary>
     <description>This addon will automatically set artwork for all movie sets in your library.
 
-The addon can search for common parent folders of movies within a set or you can specify a single artwork folder containing artwork for all your movie sets (eg &lt;set name&gt;-poster.jpg).</description>
+The addon can search for common parent folders of movies within a set or you can specify a single artwork folder containing artwork for all your movie sets (eg lt;set namegt;-poster.jpg).</description>
   </extension>
 </addon>
